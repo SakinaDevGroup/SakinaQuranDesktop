@@ -1,0 +1,35 @@
+SAKINA QURAN DESKTOP - END USER LICENSE AGREEMENT (EULA)
+
+Copyright (c) 2026 SAKINA DevGroup. All rights reserved.
+
+By installing, copying or using Sakina Quran Desktop (the "Software") you
+agree to this agreement. If you do not agree, do not install or use it.
+
+1. LICENSE GRANT
+   SAKINA DevGroup grants you a free, non-exclusive, non-transferable,
+   revocable license to install and use the Software on devices you own or
+   control, in accordance with this agreement.
+
+2. OWNERSHIP
+   The Software, its design, the name "Sakina", the logo and the
+   documentation are the property of SAKINA DevGroup. This agreement does
+   not transfer any ownership rights to you.
+
+3. RESTRICTIONS
+   You may not sell, rent, sublicense or otherwise commercially distribute
+   the Software; modify, decompile or reverse engineer it except where the
+   law expressly allows it; remove copyright notices; or distribute it other
+   than by sharing a link to the official releases page:
+   https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases
+
+4. THIRD-PARTY CONTENT
+   The Quran text (Tanzil Project), recitations, word timings and fonts
+   (Quran Foundation), Mushaf layouts and fonts (KFGQPC), translations and
+   tafsir (their authors, via SAKINA DevGroup open datasets) and the offline
+   speech model (Abdou/quran-asr-small, MIT) remain subject to their own
+   terms. The Quran text is shown verbatim and is never generated or altered.
+
+5. NO WARRANTY
+   The Software is provided "as is", without warranty of any kind. In no
+   event shall SAKINA DevGroup be liable for any claim, damages or other
+   liability arising from the use of the Software.
