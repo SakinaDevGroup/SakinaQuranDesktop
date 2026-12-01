@@ -129,13 +129,17 @@ Based on the **Sakina Hifz** app: choose a portion and your daily time, and ever
   <img src="docs/screenshots/32-madani-1405.jpg" width="49%" alt="Madani 1405 Mushaf" />
   <img src="docs/screenshots/33-recitation-settings.jpg" width="49%" alt="Recitation settings: range, repeats, pauses" />
 </p>
+<p align="center">
+  <img src="docs/screenshots/34-surahs-revelation.jpg" width="49%" alt="Surahs with the Kaaba and the Green Dome for Meccan and Medinan surahs" />
+  <img src="docs/screenshots/35-surahs-grid.jpg" width="49%" alt="Surahs, grid" />
+</p>
 
 ## Installation
 
 ### Windows
 
 1. Download `Sakina-Quran-Setup-<version>.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update 1.0.3 → 1.0.4* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
+2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update 1.0.4 → 1.0.5* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
 3. The installer is **not code-signed**: Windows SmartScreen may show *“Windows protected your PC”* — click **More info → Run anyway**.
 
 **Requirements:** Windows 10/11 x64, 4 GB RAM, about 500 MB of disk space.
