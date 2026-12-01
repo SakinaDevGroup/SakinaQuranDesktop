@@ -1,5 +1,53 @@
 # Changelog
 
+## 1.0.9 — 2026-12-01
+
+**Test yourself**
+- A new, calmer setup: choose *Recite with Tarteel AI* or *Questions*, then the portion (juz or surahs) and how many passages, with smooth switching between every option.
+- The Tarteel AI check now reveals **only the words you actually recited**. Words you skipped stay hidden until Tarteel is sure you said them, and a passage is graded only after you finish and pause.
+
+**Word by word in Persian**
+- A new *Word by word* card on *Translation & Tafsir*: Russian or **Persian (فارسی)**. The study card in the Mushaf shows the language you chose and downloads it automatically the first time.
+
+**Also new**
+- **Collections** redesigned: a *collection of the day*, cards with artwork and play-on-hover, and your playlists below.
+- **Sahih al-Bukhari**: the collection card and the *Hadith of the day* now sit side by side, more compact.
+- **Recitation settings**: a compact card with evenly aligned options.
+- **About** is now also in the sidebar, after *Contact*.
+
+**Fixes**
+- *Check for updates* always responds; the download counter in the sidebar is a perfect circle.
+
+## 1.0.8 — 2026-12-01
+
+- **A new welcome** — first start walks through four calm steps: language, appearance (with live previews), Mushaf and page colour, and offline listening. Every choice applies at once.
+- **English by default** on a new install; Tajik and Russian are one click away. If you already use Sakina, your language stays as it is.
+- **Hadith of the day** — redesigned like a page of an illuminated book, with today's date, copy, save and open-in-the-book.
+- **Contact** — a cleaner page in Sakina's own colours.
+- **Settings** — *Check for updates* is now at the end of every tab.
+
+## 1.0.7 — 2026-12-01
+
+**Sahih al-Bukhari** — a new section under *Read*, working fully offline:
+- **Tajik** — *Mukhtasari Sahehi Bukhori*: 90 books, 1,592 chapters, 2,232 hadiths.
+- **Russian** — the full *Sahih al-Bukhari* (translated by Abdulla Nirsha): 97 books, 3,469 chapters, 7,448 hadiths.
+- **Search** across every hadith by word, book, chapter or number. Tajik letters match however they are typed (ҳ/х, қ/к, ҷ/ч, ӯ/у, ӣ/и, ғ/г), and the words found are highlighted.
+- A search result opens the book right at that hadith, with a soft highlight so you see which one it is.
+- **Hadith of the day**, **saved hadiths**, chapter contents beside the text, copy with source, and previous / next book.
+
+**Reading comfort** — on the hadith pages the audio bar stays tucked away at the bottom edge and slides up when you point at it.
+
+**Fixes** — the window no longer shifts when a page scrolls to a chapter or a hadith.
+
+## 1.0.6 — 2026-12-01
+
+- **Home, Reciters and Insights** — redesigned with liquid-glass cards: a new home with today's goal and quick ways in, reciter cards with portrait rings, and an Insights page with a 30-day chart, a month calendar and top surahs and reciters.
+- **Mushaf** — choose a page colour (Classic, Cream, Sun, Lime, Mint, Sky, Rose); an illuminated surah header; a realistic paper page turn in the two-page view; smooth switching between two pages, one page and continuous view; the translation card opens and closes in one smooth motion and follows the app's theme.
+- **Tarteel AI** — the page no longer moves when Tarteel starts or stops; the audio bar glides away and back.
+- **Smoother everywhere** — theme and accent changes cross-fade without a flash, focus mode opens in one calm movement, and the ayah menu (right click) is more compact.
+- **Settings** — now in tabs. *About* shows SAKINA's Android apps with QR codes for Google Play.
+- **Contact** — a new page (after *Insights*) to send us a question, an idea or a bug report; we reply by email.
+
 ## 1.0.5 — 2026-12-01
 
 **Surahs**
