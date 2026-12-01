@@ -73,9 +73,9 @@ Based on the **Sakina Hifz** app: choose a portion and your daily time, and ever
 
 ## Features
 
-**Mushaf** — KFGQPC V4 Madani pages as vector fonts (or page images), two-page spread, single page or continuous scroll, a *text only* mode without the page background, smooth page turns, its own light/dark theme independent of the interface, word-by-word highlighting during recitation, and a study card with translation, tafsir and word-by-word meanings.
+**Mushaf** — KFGQPC V4 Madani pages as sharp vector fonts (Uthmani, colour Tajweed, Madani 1405, IndoPak), downloaded once on first opening with visible progress, two-page spread, single page or continuous scroll, a *text only* mode without the page background, smooth page turns, its own light/dark theme independent of the interface, word-by-word highlighting during recitation, and a study card with translation, tafsir and word-by-word meanings.
 
-**Listening** — reciters from Quran Foundation, ayah and word timings, repeat (off / all / one ayah), ranges, a sleep timer, an expanded player that follows the recitation, ambient sounds, Smart Cache and offline downloads.
+**Listening** — reciters from Quran Foundation, ayah and word timings, repeat (off / all / one ayah), ranges, a sleep timer, a compact player that opens on hover, a quick reciter switch right in the player (the recitation continues from the same ayah), an expanded player that follows the recitation, ambient sounds, Smart Cache, and one Download Center that shows what is on the computer, what is downloading and where it comes from.
 
 **Reading** — Tajik translation (Ayati and others), Russian, English and Farsi translations, the tafsir «Осонбаён», Tajik transliteration, five Arabic typefaces (KFGQPC Hafs, Amiri, Scheherazade, Noto Naskh, IndoPak) with a live size preview.
 
@@ -121,13 +121,20 @@ Based on the **Sakina Hifz** app: choose a portion and your daily time, and ever
   <img src="docs/screenshots/29-insights-light.jpg" width="49%" alt="Statistics" />
   <img src="docs/screenshots/28-settings-dark.jpg" width="49%" alt="Settings, dark" />
 </p>
+<p align="center">
+  <img src="docs/screenshots/30-downloads.jpg" width="49%" alt="Download Center" />
+  <img src="docs/screenshots/31-mushaf-download.jpg" width="49%" alt="First opening: download the Mushaf once" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/32-madani-1405.jpg" width="49%" alt="Madani 1405 Mushaf" />
+</p>
 
 ## Installation
 
 ### Windows
 
 1. Download `Sakina-Quran-Setup-<version>.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update 1.0.0 → 1.0.1* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
+2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update 1.0.1 → 1.0.2* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
 3. The installer is **not code-signed**: Windows SmartScreen may show *“Windows protected your PC”* — click **More info → Run anyway**.
 
 **Requirements:** Windows 10/11 x64, 4 GB RAM, about 500 MB of disk space.
