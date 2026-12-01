@@ -135,7 +135,7 @@ Based on the **Sakina Hifz** app: choose a portion and your daily time, and ever
 ### Windows
 
 1. Download `Sakina-Quran-Setup-<version>.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update 1.0.2 → 1.0.3* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
+2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update 1.0.3 → 1.0.4* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
 3. The installer is **not code-signed**: Windows SmartScreen may show *“Windows protected your PC”* — click **More info → Run anyway**.
 
 **Requirements:** Windows 10/11 x64, 4 GB RAM, about 500 MB of disk space.

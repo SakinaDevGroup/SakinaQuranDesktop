@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.4 — 2026-12-01
+
+**Windows: smoother animations** (macOS is unchanged)
+- When the audio bar hides (e.g. Tartil AI starts) or the sidebar opens, the Mushaf pages are re-fitted once and then glide to their new size, instead of being re-measured on every frame.
+- Glass panels are drawn solid (no background blur), the Tartil button ring turns instead of being repainted, and a theme change fades only the large surfaces.
+- The window no longer uses the Mica material, which was hidden under the app anyway but still composited under every animation.
+
 ## 1.0.3 — 2026-12-01
 
 **Recitation settings** (as in the Sakina Quran phone app)
