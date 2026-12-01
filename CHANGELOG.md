@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.5 — 2026-12-01
+
+**Surahs**
+- A new page design: overview tiles that are also filters (all, Meccan, Medinan, favourites), the surah number in an eight-pointed star, and the surah that is playing marked in the list.
+- Meccan surahs carry an emblem of the Kaaba, Medinan surahs the Green Dome of the Prophet's Mosque — in the list, the grid and the filters, on light and dark themes.
+
+**Recitation settings**
+- A more compact card; the reciter is now a clear button with the reciter's photo, and the reciter list always fits the window.
+
+**Animations**
+- Windows: the animations are back exactly as in 1.0.3 (the pages follow the audio bar and the sidebar as they slide), now lighter — a page's lines are measured once, so following a resize is simple arithmetic.
+
 ## 1.0.4 — 2026-12-01
 
 **Windows: smoother animations** (macOS is unchanged)
