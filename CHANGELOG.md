@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.0.2 — 2026-12-01
+
+**Mushaf**
+- The Mushaf is always drawn from sharp vector fonts; the page-image mode is gone.
+- First opening: a card offers to download the chosen Mushaf once (with live progress, pause and retry). Pages appear only when everything is installed — no more blank “font loading” pages. Pages also wait for their font before turning, so a page is never shown half drawn.
+- The style menu lists only the Mushafs on this computer, with a link to download more.
+- Madani 1405: the surah frame now spans the line as in print.
+- Tartil AI in the continuous *text only* mode colours the words, not whole bands.
+
+**Download Center**
+- The Offline Library and the Download Center are now one clear page: an overview, *Downloading now* with progress, speed and source, and tabs for the Mushaf, translations and tafsir, recitations (what each reciter has on this computer) and storage.
+
+**Player**
+- The audio bar is a small pill that opens smoothly on hover.
+- Choose a reciter right in the player: the recitation switches at once and continues from the same ayah; the choice becomes the default.
+
+**Windows**
+- Tartil AI hears the microphone through an audio worklet, so no audio is lost while the page is busy; the Windows “communications” effects and noise suppression that cut long recited vowels are turned off.
+- Lighter drawing of the recited-word highlight on Windows; the app's own address is recognised correctly on Windows.
+
+**Fixes** — the collapsed sidebar no longer shows scroll bars or shifts its icons; a neat dot instead of a number on the downloads icon; the duplicate page caption above the player is gone.
+
 ## 1.0.1 — 2026-11-30
 
 **Updates**
