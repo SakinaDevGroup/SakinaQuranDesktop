@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.3 — 2026-12-01
+
+**Recitation settings** (as in the Sakina Quran phone app)
+- A new card, opened from the sliders button on the Mushaf toolbar and in the player: choose a range of ayahs — it may cross surahs and starts on the pages you have open — then how many times to read each ayah and the whole set (1, 2, 3, 5 or without end), a pause after every ayah (1–5 seconds, or as long as the ayah itself, to recite it after the reciter) and the speed, then *Apply*.
+- While it plays, the card shows the pass and the reading of the current ayah, with *Stop*; the collapsed player shows the pass too. Pausing during a rest keeps the place, and moving to another ayah by hand continues the plan from there.
+- The reciter can be changed right in the card.
+
 ## 1.0.2 — 2026-12-01
 
 **Mushaf**
