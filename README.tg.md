@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои Windows</b></a> — <code>Sakina-Quran-Setup-1.0.9.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои Windows</b></a> — <code>Sakina-Quran-Setup-1.1.0.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои macOS</b></a> — <code>Sakina-Quran-1.0.9-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.0.9-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои macOS</b></a> — <code>Sakina-Quran-1.1.0-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.0-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">Чӣ нав аст</a>
 </p>
@@ -32,14 +32,19 @@
   <img src="docs/screenshots/03-mushaf-light.jpg" width="49%" alt="Мусҳаф" />
 </p>
 
-## Чӣ нав аст дар 1.0.9
+## Чӣ нав аст дар 1.1.0
 
-- **Худро санҷед** бо тарҳи нав — санҷиш бо Tarteel AI акнун **танҳо калимаҳоеро мекушояд, ки шумо воқеан хондед**.
-- **Калима ба калима бо форсӣ (فارسی)** дар қатори русӣ — дар саҳифаи *Тарҷума ва тафсир* интихоб мешавад.
-- **Маҷмӯаҳо** бо тарҳи нав ва *маҷмӯаи рӯз*.
-- Аз версияи 1.0.5 инчунин: **Саҳеҳи Бухорӣ** (тоҷикӣ ва русӣ), **хуш омадед** дар чор қадам, **ранги саҳифаҳо**, **варақзании** воқеӣ, саҳифаҳои **«Тамос»** ва **«Дар бораи барнома»**.
+- **Таҷвид** — саҳифаи нав: ҳар қоида дар саҳифаи худ — калимае бо он қоида, чӣ талаб мекунад, чанд бор дар Қуръон омадааст, ҳарфҳояш ва ояти кӯтоҳ аз ҷузъи 30. Панели хурд ҳар қоидаро якбора мекушояд.
+- **Рангҳои таҷвид** дар реҷаи «оят ба оят»: як тугма матни арабиро аз рӯи қоидаҳо ранг мекунад — аз навишти Усмонӣ, пурра офлайн.
+- **Оғози сура** бо ном, маъно, макки ё маданӣ, шумораи оятҳо ва басмала; корти нави **садоҳои паси замина**; ҷадвалҳои ҳамвори Бухорӣ, панели марказии Мусҳаф.
+- **Боэътимодтар:** саҳифаи афтода худ аз нав кушода мешавад (бе равзанаи сафед).
 
 Рӯйхати пурра — дар [CHANGELOG](CHANGELOG.md).
+
+<p align="center">
+  <img src="docs/screenshots/51-tajweed-rule.jpg" width="49%" alt="Қоидаи таҷвид: ихфо" />
+  <img src="docs/screenshots/52-tajweed-colours.jpg" width="49%" alt="Рангҳои таҷвид дар матн" />
+</p>
 
 ## Имкониятҳо
 
@@ -78,8 +83,8 @@
 
 ### Windows
 
-1. `Sakina-Quran-Setup-1.0.9.exe`-ро аз [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest) боргирӣ кунед ва иҷро намоед.
-2. Агар барнома аллакай насб бошад, насбкунанда *Навсозӣ → 1.0.9*-ро бо тугмаи **Навсозӣ** нишон медиҳад — ҳамаи маълумот нигоҳ дошта мешавад.
+1. `Sakina-Quran-Setup-1.1.0.exe`-ро аз [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest) боргирӣ кунед ва иҷро намоед.
+2. Агар барнома аллакай насб бошад, насбкунанда *Навсозӣ → 1.1.0*-ро бо тугмаи **Навсозӣ** нишон медиҳад — ҳамаи маълумот нигоҳ дошта мешавад.
 3. Агар SmartScreen огоҳӣ диҳад: **Маълумоти бештар → Ба ҳар ҳол иҷро кардан**.
 
 ### macOS

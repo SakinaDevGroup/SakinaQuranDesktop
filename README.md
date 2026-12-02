@@ -6,7 +6,7 @@
 
 <p align="center">
   The Quran on <b>Windows</b> and <b>macOS</b> — the Madani Mushaf page by page, reciters from Quran Foundation with word-by-word highlighting,
-  translations, tafsir and word-by-word meanings, <b>Sahih al-Bukhari</b>, and <b>Hifz</b> with <b>Tarteel AI</b>, which listens to your recitation and follows it in the Mushaf.
+  translations, tafsir and word-by-word meanings, <b>Sahih al-Bukhari</b>, a <b>Tajweed</b> guide with coloured text, and <b>Hifz</b> with <b>Tarteel AI</b>, which listens to your recitation and follows it in the Mushaf.
   Works offline.
 </p>
 
@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for Windows</b></a> — <code>Sakina-Quran-Setup-1.0.9.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for Windows</b></a> — <code>Sakina-Quran-Setup-1.1.0.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for macOS</b></a> — <code>Sakina-Quran-1.0.9-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.0.9-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for macOS</b></a> — <code>Sakina-Quran-1.1.0-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.0-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.tg.md">Тоҷикӣ</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new</a>
 </p>
@@ -39,14 +39,26 @@
   <img src="docs/screenshots/04-mushaf-dark.jpg" width="49%" alt="Mushaf, dark theme" />
 </p>
 
-## What's new in 1.0.9
+## What's new in 1.1.0
 
-- **Test yourself**, redesigned — and the Tarteel AI check now reveals **only the words you actually recited**.
-- **Word by word in Persian (فارسی)** next to Russian, chosen on the *Translation & Tafsir* page.
-- **Collections**, redesigned, with a *collection of the day*.
-- **Sahih al-Bukhari** in Tajik and Russian, a **welcome** in four steps, **page colours** for the Mushaf, a realistic **page turn**, **Contact** and **About** pages — all added since 1.0.5.
+- **Tajweed** — a new page: every rule on its own page, with a word that carries it, what it asks, how often it occurs in the Quran, its letters and a short ayah from juz 30. A compact bar jumps to any rule.
+- **Tajweed colours** in the ayah-by-ayah view: one button colours the Arabic text by its rules, read from the Uthmani spelling, fully offline.
+- **Surah opening** with the surah's name, meaning, revelation, length and the basmala; a new **ambient sounds** card; smoother Bukhari tabs, a centred Mushaf toolbar.
+- **More reliable:** a crashed page reopens by itself (no more white window), and a page that fails to open shows a *Reload* card.
 
 Full list in the [changelog](CHANGELOG.md).
+
+## Tajweed — the rules, in the Book's own words
+
+A new **Tajweed** page (after *Sahih al-Bukhari*) teaches the sixteen rules one at a time, in the order a halaqa uses: the nasal rules, qalqala, the madds, heavy and silent letters. Each rule shows a word that carries it, set large in its colour, what it asks of the reciter, how many times it occurs in the Quran, its letters, and a short ayah from juz 30 with every rule coloured — with *Open in the Quran*. In the ayah-by-ayah view the **Tajweed** button colours the text itself; point at a coloured letter to see its rule. The rules are read from the Uthmani spelling, so they are exact and work offline (they show where the rules are; they do not judge your recitation).
+
+<p align="center">
+  <img src="docs/screenshots/51-tajweed-rule.jpg" width="49%" alt="A tajweed rule: ikhfa, with its letters and an example ayah" />
+  <img src="docs/screenshots/52-tajweed-colours.jpg" width="49%" alt="Tajweed colours in the ayah-by-ayah view" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/53-tajweed-guide.jpg" width="49%" alt="The tajweed guide: all sixteen rules" />
+</p>
 
 ## Mushaf — calm, sharp, yours
 
@@ -120,7 +132,7 @@ The *Word by word* card on *Translation & Tafsir* lets you choose **Русски
 
 **Listening** — *Recitation settings*: choose a range of ayahs (it may cross surahs), repeat each ayah and the whole set (1–5 times or without end), a pause after every ayah (seconds, or as long as the ayah — time to recite it yourself) and the speed. Reciters from Quran Foundation, ayah and word timings, repeat, a sleep timer, a compact player that opens on hover, curated **Collections** and your own playlists, ambient sounds, Smart Cache, and one Download Center.
 
-**Reading** — Tajik translation (Ayati and others), Russian, English and Farsi translations, the tafsir «Осонбаён», Tajik transliteration, word-by-word meanings in Russian and Persian, five Arabic typefaces (KFGQPC Hafs, Amiri, Scheherazade, Noto Naskh, IndoPak) with a live size preview, and **Sahih al-Bukhari** in Tajik and Russian.
+**Reading** — tajweed colours and a tajweed guide, Tajik translation (Ayati and others), Russian, English and Farsi translations, the tafsir «Осонбаён», Tajik transliteration, word-by-word meanings in Russian and Persian, five Arabic typefaces (KFGQPC Hafs, Amiri, Scheherazade, Noto Naskh, IndoPak) with a live size preview, and **Sahih al-Bukhari** in Tajik and Russian.
 
 **Everything at hand** — search everything at once (surahs, ayahs, translations, settings, commands) with `Ctrl K` / `⌘K`, a right-click card on any ayah (play, from here, repeat, translation, tafsir, bookmark, copy, note), bookmarks, notes, reading history and **Insights** with a 30-day chart.
 
@@ -181,15 +193,15 @@ The *Word by word* card on *Translation & Tafsir* lets you choose **Русски
 
 ### Windows
 
-1. Download `Sakina-Quran-Setup-1.0.9.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update → 1.0.9* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
+1. Download `Sakina-Quran-Setup-1.1.0.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
+2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update → 1.1.0* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
 3. The installer is **not code-signed**: Windows SmartScreen may show *“Windows protected your PC”* — click **More info → Run anyway**.
 
 **Requirements:** Windows 10/11 x64, 4 GB RAM, about 500 MB of disk space.
 
 ### macOS
 
-1. Download the DMG from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest): `Sakina-Quran-1.0.9-arm64.dmg` for Apple Silicon (M1–M5), `Sakina-Quran-1.0.9-x64.dmg` for Intel. Open it and drag **Sakina Quran** into **Applications**.
+1. Download the DMG from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest): `Sakina-Quran-1.1.0-arm64.dmg` for Apple Silicon (M1–M5), `Sakina-Quran-1.1.0-x64.dmg` for Intel. Open it and drag **Sakina Quran** into **Applications**.
 2. **Before the first start**, open **Terminal** (`⌘ Space` → *Terminal* → `Return`) and run:
 
    ```bash

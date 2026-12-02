@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.0 — 2026-12-02
+
+**Tajweed**
+- A new *Tajweed* page after *Sahih al-Bukhari*: every rule on its own page — a word that carries it, what it asks, how often it occurs in the Quran, its letters and a short ayah from juz 30 with every rule coloured (and *Open in the Quran*). A compact bar jumps straight to any rule; ← → move between them.
+- Tajweed colours in the ayah-by-ayah view: a *Tajweed* button colours the Arabic text by its rules (ghunna, idgham, ikhfa, iqlab, qalqala, the madds, heavy and silent letters). Point at a coloured letter to see its rule. Read from the Uthmani spelling, fully offline. The colour key sits folded under the surah header.
+
+**Reading and listening**
+- Each surah in the ayah-by-ayah view opens with a compact header: number, name and meaning, Meccan or Medinan, ayah count, Arabic name, and the basmala with its translation.
+- A new ambient sounds card: one tile per sound, with its own level.
+- Smooth switching between *Books* and *Saved* in Sahih al-Bukhari; a compact, centred Mushaf toolbar; a calmer *Contact* header; dates in the app's language.
+
+**Reliability**
+- A crashed page reopens by itself on the same page, at a lighter zoom; very large zoomed Mushaf pages stay within what weaker graphics cards can draw.
+- A page that fails to open shows a *Reload* card instead of a blank window.
+
 ## 1.0.9 — 2026-12-01
 
 **Test yourself**
