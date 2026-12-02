@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои Windows</b></a> — <code>Sakina-Quran-Setup-1.1.0.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои Windows</b></a> — <code>Sakina-Quran-Setup-1.1.1.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои macOS</b></a> — <code>Sakina-Quran-1.1.0-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.0-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои macOS</b></a> — <code>Sakina-Quran-1.1.1-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.1-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">Чӣ нав аст</a>
 </p>
@@ -31,6 +31,12 @@
   <img src="docs/screenshots/01-home-light.jpg" width="49%" alt="Асосӣ" />
   <img src="docs/screenshots/03-mushaf-light.jpg" width="49%" alt="Мусҳаф" />
 </p>
+
+## Чӣ нав аст дар 1.1.1
+
+- **Иҷозатҳо дар ҷои лозимӣ:** агар Tarteel AI микрофонро истифода бурда натавонад, корт бо тугмаи **«Иҷозат додан»** кушода мешавад — дар Windows микрофонро худ фаъол мекунад, дар macOS муколамаи системаӣ боз пайдо мешавад (бе рафтан ба Танзимот). Ҳамин корт бо шинохти нутқ ва интернет пеш аз боргирӣ кӯмак мекунад ва амал худ идома меёбад.
+- **Танзимот → Иҷозатҳо:** микрофон, шинохти нутқ, интернет ва огоҳиномаҳо дар як ҷо.
+- **Рӯйхатҳои интихоб** бо тарҳи барнома (дар мавзӯи торики Windows хонда мешаванд) ва корти омӯзиши ҳамвор дар реҷаи «оят ба оят».
 
 ## Чӣ нав аст дар 1.1.0
 
@@ -83,8 +89,8 @@
 
 ### Windows
 
-1. `Sakina-Quran-Setup-1.1.0.exe`-ро аз [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest) боргирӣ кунед ва иҷро намоед.
-2. Агар барнома аллакай насб бошад, насбкунанда *Навсозӣ → 1.1.0*-ро бо тугмаи **Навсозӣ** нишон медиҳад — ҳамаи маълумот нигоҳ дошта мешавад.
+1. `Sakina-Quran-Setup-1.1.1.exe`-ро аз [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest) боргирӣ кунед ва иҷро намоед.
+2. Агар барнома аллакай насб бошад, насбкунанда *Навсозӣ → 1.1.1*-ро бо тугмаи **Навсозӣ** нишон медиҳад — ҳамаи маълумот нигоҳ дошта мешавад.
 3. Агар SmartScreen огоҳӣ диҳад: **Маълумоти бештар → Ба ҳар ҳол иҷро кардан**.
 
 ### macOS

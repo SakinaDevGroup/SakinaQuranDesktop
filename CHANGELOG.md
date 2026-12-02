@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.1 — 2026-12-02
+
+**Permissions, right where they are needed**
+- When Tarteel AI cannot use the microphone, a card opens with *Allow*: on Windows it switches the microphone on (the user's own privacy switches, no administrator needed); on macOS a refused microphone is asked for again with the system's own dialog. The card notices the moment access is on and starts Tarteel AI by itself.
+- The same card for speech recognition (macOS) and the internet: before a download the app checks that the server can really be reached (a firewall block too), and the download continues by itself once the connection is back.
+- *Settings → Permissions*: the microphone, speech recognition, internet and notifications in one place, with their state and one-click actions.
+
+**Also**
+- Every dropdown is drawn by the app in its own theme (readable in the dark theme on Windows), opens on the current choice, with keyboard and type-ahead.
+- The study card in the ayah-by-ayah view opens and closes in one motion; the Tajweed page follows the address.
+
 ## 1.1.0 — 2026-12-02
 
 **Tajweed**

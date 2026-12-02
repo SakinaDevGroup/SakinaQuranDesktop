@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для Windows</b></a> — <code>Sakina-Quran-Setup-1.1.0.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для Windows</b></a> — <code>Sakina-Quran-Setup-1.1.1.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для macOS</b></a> — <code>Sakina-Quran-1.1.0-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.0-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для macOS</b></a> — <code>Sakina-Quran-1.1.1-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.1-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.tg.md">Тоҷикӣ</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">Что нового</a>
 </p>
@@ -37,6 +37,12 @@
   <img src="docs/screenshots/03-mushaf-light.jpg" width="49%" alt="Мусхаф с орнаментальным заголовком суры" />
   <img src="docs/screenshots/04-mushaf-dark.jpg" width="49%" alt="Мусхаф, тёмная тема" />
 </p>
+
+## Что нового в 1.1.1
+
+- **Разрешения там, где они нужны:** если Tarteel AI не может использовать микрофон, открывается карточка с кнопкой **«Разрешить»** — в Windows она сама включает микрофон, в macOS снова появляется системный диалог (без перехода в Настройки). Та же карточка помогает с распознаванием речи и с интернетом перед загрузкой, и действие продолжается само.
+- **Настройки → Разрешения:** микрофон, распознавание речи, интернет и уведомления в одном месте.
+- **Выпадающие списки** в стиле приложения (читаются в тёмной теме Windows) и плавная карточка изучения в режиме «аят за аятом».
 
 ## Что нового в 1.1.0
 
@@ -153,13 +159,13 @@
 
 ### Windows
 
-1. Скачайте `Sakina-Quran-Setup-1.1.0.exe` со страницы [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Запустите. Если Sakina Quran уже установлена, установщик покажет *Обновление → 1.1.0* с кнопкой **Обновить** — папка, настройки, закладки, прогресс Хифза и загрузки сохранятся.
+1. Скачайте `Sakina-Quran-Setup-1.1.1.exe` со страницы [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
+2. Запустите. Если Sakina Quran уже установлена, установщик покажет *Обновление → 1.1.1* с кнопкой **Обновить** — папка, настройки, закладки, прогресс Хифза и загрузки сохранятся.
 3. Установщик **не подписан**: если SmartScreen покажет «Windows защитила ваш компьютер», нажмите **Подробнее → Выполнить в любом случае**.
 
 ### macOS
 
-1. Скачайте DMG: `Sakina-Quran-1.1.0-arm64.dmg` для Apple Silicon (M1–M5) или `Sakina-Quran-1.1.0-x64.dmg` для Intel. Откройте и перетащите **Sakina Quran** в **Программы**.
+1. Скачайте DMG: `Sakina-Quran-1.1.1-arm64.dmg` для Apple Silicon (M1–M5) или `Sakina-Quran-1.1.1-x64.dmg` для Intel. Откройте и перетащите **Sakina Quran** в **Программы**.
 2. **Перед первым запуском** откройте **Терминал** (`⌘ Пробел` → *Терминал*) и выполните:
 
    ```bash
