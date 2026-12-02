@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.2 — 2026-12-02
+
+- **Yasser Ad Dussary is the default reciter** for new installs and anyone who never picked one; he leads the reciters on the Home page and now has his portrait.
+- Opening Settings or Downloads from the fullscreen Mushaf shows the page normally; going back returns to fullscreen.
+- Removing a Mushaf in the Download Center shows *Removing… → Removed* instead of "Installing".
+- Pages are prepared in the background after start, so switching pages no longer shows an empty frame.
+
 ## 1.1.1 — 2026-12-02
 
 **Permissions, right where they are needed**
