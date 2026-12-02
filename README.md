@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for Windows</b></a> — <code>Sakina-Quran-Setup-1.1.1.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for Windows</b></a> — <code>Sakina-Quran-Setup-1.1.2.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for macOS</b></a> — <code>Sakina-Quran-1.1.1-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.1-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for macOS</b></a> — <code>Sakina-Quran-1.1.2-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.2-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.tg.md">Тоҷикӣ</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new</a>
 </p>
@@ -199,15 +199,15 @@ The *Word by word* card on *Translation & Tafsir* lets you choose **Русски
 
 ### Windows
 
-1. Download `Sakina-Quran-Setup-1.1.1.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update → 1.1.1* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
+1. Download `Sakina-Quran-Setup-1.1.2.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
+2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update → 1.1.2* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
 3. The installer is **not code-signed**: Windows SmartScreen may show *“Windows protected your PC”* — click **More info → Run anyway**.
 
 **Requirements:** Windows 10/11 x64, 4 GB RAM, about 500 MB of disk space.
 
 ### macOS
 
-1. Download the DMG from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest): `Sakina-Quran-1.1.1-arm64.dmg` for Apple Silicon (M1–M5), `Sakina-Quran-1.1.1-x64.dmg` for Intel. Open it and drag **Sakina Quran** into **Applications**.
+1. Download the DMG from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest): `Sakina-Quran-1.1.2-arm64.dmg` for Apple Silicon (M1–M5), `Sakina-Quran-1.1.2-x64.dmg` for Intel. Open it and drag **Sakina Quran** into **Applications**.
 2. **Before the first start**, open **Terminal** (`⌘ Space` → *Terminal* → `Return`) and run:
 
    ```bash
