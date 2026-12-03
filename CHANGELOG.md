@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.6 — 2026-12-03
+
+- **Tarteel AI** waits on similar ayahs (the same, or one word apart) until one is clearly being read, and confirms the first place before moving the page — no more switching between surahs; the open page and moving on to a similar surah are checked the same way.
+- The Arabic and translation sizes from Settings apply everywhere (azkar, duas, names of Allah, Tajweed, Hifz, search, player).
+- Ayah-by-ayah view: the highlight and the scroll move as one on next / previous.
+- Pages follow the reader like a real book: a 3D riffle of up to six leaves to a far spread (two-page view), a soft slide (single page), an unhurried eased scroll without dark flicker (continuous view).
+- App-styled hint cards instead of system tooltips; a stepper for the Mushaf page; compact font picker and shortcuts card; readable dialogs over light pages; thin scrollbars on Windows.
+
 ## 1.1.5 — 2026-12-03
 
 - The app, the desktop widget, the floating widget and the menu-bar card play as one: explicit play / pause on every control, so none can undo another.
