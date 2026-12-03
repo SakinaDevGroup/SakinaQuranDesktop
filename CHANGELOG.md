@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.3 — 2026-12-03
+
+**Worship (new section)**
+- Prayer times calculated offline for any city (Hanafi by default; Shafi‘i, Maliki, Hanbali and 12 methods in Settings), any day or month with a monthly timetable, the Hijri calendar and the blessed days ahead, and notifications.
+- Azkar & duas: morning/evening azkar and 130 more collections with counters, duas from the Quran and Sunnah, ruqya, tasbih, the names of Allah and the khatm dua; reading and meaning unfold under the Arabic.
+- Khatm plan: the whole Quran in the days you choose, with today's pages and catching up.
+
+**Desktop widget** — macOS: a WidgetKit widget (small/medium/large) with the reciter, the surah, controls and the ayah being recited, following the app's theme and Quran font. Windows: a desktop player with the same design.
+
+**Also** — a menu-bar / tray player card, background playback when the window is closed, Touch Bar controls, a keyboard-shortcuts sheet (?), smoother search fields and a scrollable Settings tab bar.
+
 ## 1.1.2 — 2026-12-02
 
 - **Yasser Ad Dussary is the default reciter** for new installs and anyone who never picked one; he leads the reciters on the Home page and now has his portrait.
