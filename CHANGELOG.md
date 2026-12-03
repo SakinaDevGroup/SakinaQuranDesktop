@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.4 — 2026-12-03
+
+- **Widgets in one click:** Settings → Widgets — choose Small, Medium or Large and press *Add to desktop*; the widget appears on the desktop at once on macOS and Windows (reciter, surah, controls and the ayah being recited).
+- The Arabic font chosen in Settings is used everywhere: azkar, duas, names of Allah, tasbih, surah names.
+- Khatm plan opens the plan's first page in the Mushaf, even during a recitation.
+- The menu-bar player card shows what is playing at once; smoother names-of-Allah card.
+
 ## 1.1.3 — 2026-12-03
 
 **Worship (new section)**
