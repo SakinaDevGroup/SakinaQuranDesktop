@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для Windows</b></a> — <code>Sakina-Quran-Setup-1.1.3.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для Windows</b></a> — <code>Sakina-Quran-Setup-1.1.4.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для macOS</b></a> — <code>Sakina-Quran-1.1.3-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.3-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для macOS</b></a> — <code>Sakina-Quran-1.1.4-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.4-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.tg.md">Тоҷикӣ</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">Что нового</a>
 </p>
@@ -159,13 +159,13 @@
 
 ### Windows
 
-1. Скачайте `Sakina-Quran-Setup-1.1.3.exe` со страницы [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Запустите. Если Sakina Quran уже установлена, установщик покажет *Обновление → 1.1.3* с кнопкой **Обновить** — папка, настройки, закладки, прогресс Хифза и загрузки сохранятся.
+1. Скачайте `Sakina-Quran-Setup-1.1.4.exe` со страницы [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
+2. Запустите. Если Sakina Quran уже установлена, установщик покажет *Обновление → 1.1.4* с кнопкой **Обновить** — папка, настройки, закладки, прогресс Хифза и загрузки сохранятся.
 3. Установщик **не подписан**: если SmartScreen покажет «Windows защитила ваш компьютер», нажмите **Подробнее → Выполнить в любом случае**.
 
 ### macOS
 
-1. Скачайте DMG: `Sakina-Quran-1.1.3-arm64.dmg` для Apple Silicon (M1–M5) или `Sakina-Quran-1.1.3-x64.dmg` для Intel. Откройте и перетащите **Sakina Quran** в **Программы**.
+1. Скачайте DMG: `Sakina-Quran-1.1.4-arm64.dmg` для Apple Silicon (M1–M5) или `Sakina-Quran-1.1.4-x64.dmg` для Intel. Откройте и перетащите **Sakina Quran** в **Программы**.
 2. **Перед первым запуском** откройте **Терминал** (`⌘ Пробел` → *Терминал*) и выполните:
 
    ```bash
