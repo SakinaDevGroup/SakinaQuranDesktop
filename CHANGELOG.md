@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.5 — 2026-12-03
+
+- The app, the desktop widget, the floating widget and the menu-bar card play as one: explicit play / pause on every control, so none can undo another.
+- A pause pressed while a recitation loads is kept (it no longer starts by itself).
+- The menu-bar card unfolds from its icon and folds back like the system's Now Playing card; its extra button is gone.
+
 ## 1.1.4 — 2026-12-03
 
 - **Widgets in one click:** Settings → Widgets — choose Small, Medium or Large and press *Add to desktop*; the widget appears on the desktop at once on macOS and Windows (reciter, surah, controls and the ayah being recited).
