@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои Windows</b></a> — <code>Sakina-Quran-Setup-1.1.5.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои Windows</b></a> — <code>Sakina-Quran-Setup-1.1.6.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои macOS</b></a> — <code>Sakina-Quran-1.1.5-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.5-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Боргирӣ барои macOS</b></a> — <code>Sakina-Quran-1.1.6-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.6-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">Чӣ нав аст</a>
 </p>
@@ -89,8 +89,8 @@
 
 ### Windows
 
-1. `Sakina-Quran-Setup-1.1.5.exe`-ро аз [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest) боргирӣ кунед ва иҷро намоед.
-2. Агар барнома аллакай насб бошад, насбкунанда *Навсозӣ → 1.1.5*-ро бо тугмаи **Навсозӣ** нишон медиҳад — ҳамаи маълумот нигоҳ дошта мешавад.
+1. `Sakina-Quran-Setup-1.1.6.exe`-ро аз [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest) боргирӣ кунед ва иҷро намоед.
+2. Агар барнома аллакай насб бошад, насбкунанда *Навсозӣ → 1.1.6*-ро бо тугмаи **Навсозӣ** нишон медиҳад — ҳамаи маълумот нигоҳ дошта мешавад.
 3. Агар SmartScreen огоҳӣ диҳад: **Маълумоти бештар → Ба ҳар ҳол иҷро кардан**.
 
 ### macOS
