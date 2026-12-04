@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.6 — 2026-12-04
+
+- **Three views in the full-screen player:** **Full**, **Ayah** (the former Compact view: the ayah large with the player card) and **Nature** — only the scene and its sound, with the top bar stepping aside while the mouse rests. **Nature** appears in the switch only while a background sound is on; turning every sound off brings the previous view back. Switching is smooth, and the choice is remembered.
+- **Ayah carousel:** in the Ayah view the finished ayah slides up, loses its colour and fades while the next one rises from below and lights up. Going back (previous ayah) plays it in reverse. The short pause between two ayahs no longer flashes the surah's first ayah (also in the Full view's list).
+- **Word sync only:** the player card always shows the word-by-word follow-along (the Queue tab is gone from it).
+- **New background sounds with their own scenes:** **Campfire** (wood crackling, logs burning at night), **Night** (crickets under a starry sky) and **Thunder** (a distant storm, clouds lit from within). Real CC0 recordings and HD videos; a soft limiter keeps thunder claps and crackling clean.
+- **Background sounds card:** frosted glass, opens and closes smoothly, closes with a click anywhere else or Esc; every sound tile keeps one size (the volume appears inside the tile).
+- **Range repeat in one compact pill:** ayahs from–to, ×1 to ×10 or ×∞, and one Repeat / Stop button.
+- **Smoother details:** the sounds button and the view switch resize smoothly when their labels change.
+- **Fixes:** the volume slider's knob on the player card no longer stretches into a wide bar on hover; dialogs no longer open with the close button outlined.
+- **Windows updates fixed:** versions 1.2.4 and 1.2.5 could fail to update with "Cannot find module … GenericProvider". From 1.2.6 the in-app update works again (only the changed parts are downloaded).
+
 ## 1.2.5 — 2026-12-04
 
 - **Compact view for ayah-by-ayah reciters:** a new **Compact view** button in the full-screen player turns the page into one glass player card with the current ayah shown large above it, so the nature scene stays in view. **Full view** brings the usual layout back; the choice is remembered.
