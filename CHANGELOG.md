@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.2 — 2026-12-04
+
+- **Switch the recitation AI in one click:** right-click the AI microphone in the Mushaf or in Hifz practice to choose Tarteel AI or Tilawa AI (with each model's status and download).
+- **Hifz practice with Tilawa AI:** when Tilawa AI is chosen, the recitation check listens with it and marks missed or wrong words.
+- **Reciter photos are kept on this computer:** downloaded once, shown at once on every visit (offline too); a quiet weekly check replaces only photos that changed, and photos no longer used are deleted. Quran Foundation photos keep their 7-day limit.
+- **Reciter page:** the card behind the name fades in once the photo is ready — no blink on the first visit.
+- **Smooth study card:** the translation / tafsir card opens and closes smoothly in all three Mushaf views. In the all-pages view it slides in from the left as the pages make room, keeping the line being read in place; in the two-page view the left page fades out before the card appears — no blurred box or clipped text.
+- **Mushaf page field:** typing a number no longer jumps on every digit; Enter or the new ↵ button opens the page, Esc puts the current page back.
+
 ## 1.2.1 — 2026-12-04
 
 - **Tilawa AI** — a second recitation AI next to Tarteel AI (Settings → Mushaf). It runs fully on this computer, follows your recitation word by word and marks mistakes in orange and red. It keeps to the place you are reading: a slip of a few words that also occur in another surah no longer moves it there, and after a misread it finds you again within a word or two.
