@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.5 — 2026-12-04
+
+- **Compact view for ayah-by-ayah reciters:** a new **Compact view** button in the full-screen player turns the page into one glass player card with the current ayah shown large above it, so the nature scene stays in view. **Full view** brings the usual layout back; the choice is remembered.
+- **Smooth ayah changes:** in the compact view the finished ayah drifts up and fades away while the next one rises softly into place.
+- **Readable on every scene:** the ayah and its translation are shaded to suit each background (rain, river, ocean, wind, birds), and the playing word stays highlighted.
+- **Volume on the player card:** the compact card (also for whole-surah reciters) now has its own volume control.
+- **Windows:** the full-screen player keeps its sound button clear of the window buttons, and the window buttons stay light over a scene.
+
 ## 1.2.4 — 2026-12-04
 
 - **Smaller Windows updates:** the in-app **Update** downloads only the changed parts of the installer (a differential download). The block map of every published installer is kept in a permanent `update-files` release, so this keeps working after old version releases are removed. If it isn't possible, the full installer is downloaded as before.
