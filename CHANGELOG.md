@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.3 — 2026-12-04
+
+- **Nature scenes in the full-screen player:** with a background sound on, a matching high-quality video plays behind the player: rain on a window, the sea, a forest waterfall, wind in the grass, a misty forest. It loops without a cut, dissolves between scenes, and fades away when the sounds stop; with no sound on, the player is unchanged. The videos ship with the app (offline).
+- **Real nature recordings** replace the synthesised background sounds, with evened-out loudness and seamless loops.
+- **Sounds button in the player** opens the sound panel and shows the playing sound; with several on, the scene follows the newest.
+- **Glass artwork over the scene:** the surah card turns to frosted glass and the player uses its dark look with soft shading, so text stays readable.
+- **Full-screen player for every reciter:** the ↑ arrow also opens it for whole-surah reciters, as a calm screen with the scene (or artwork) and one compact glass player.
+
 ## 1.2.2 — 2026-12-04
 
 - **Switch the recitation AI in one click:** right-click the AI microphone in the Mushaf or in Hifz practice to choose Tarteel AI or Tilawa AI (with each model's status and download).
