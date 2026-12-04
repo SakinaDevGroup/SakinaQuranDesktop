@@ -5,7 +5,7 @@
 - **Switch the recitation AI in one click:** right-click the AI microphone in the Mushaf or in Hifz practice to choose Tarteel AI or Tilawa AI (with each model's status and download).
 - **Hifz practice with Tilawa AI:** when Tilawa AI is chosen, the recitation check listens with it and marks missed or wrong words.
 - **Reciter photos are kept on this computer:** downloaded once, shown at once on every visit (offline too); a quiet weekly check replaces only photos that changed, and photos no longer used are deleted. Quran Foundation photos keep their 7-day limit.
-- **Reciter page:** the card behind the name fades in once the photo is ready — no blink on the first visit.
+- **Reciter page opens without a blink:** the page fades in whole, the glass card keeps one look from the first frame (it no longer flickers as the page fade ends), the portrait fades in without a placeholder first, and the background tint appears softly. All pages now open with this fade.
 - **Smooth study card:** the translation / tafsir card opens and closes smoothly in all three Mushaf views. In the all-pages view it slides in from the left as the pages make room, keeping the line being read in place; in the two-page view the left page fades out before the card appears — no blurred box or clipped text.
 - **Mushaf page field:** typing a number no longer jumps on every digit; Enter or the new ↵ button opens the page, Esc puts the current page back.
 
