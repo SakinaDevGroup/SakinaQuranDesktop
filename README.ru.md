@@ -5,8 +5,8 @@
 <h1 align="center">Sakina Quran — Desktop</h1>
 
 <p align="center">
-  Коран на <b>Windows</b> и <b>macOS</b>: Мединский Мусхаф постранично, чтецы Quran Foundation с подсветкой слов,
-  переводы, тафсир и пословный перевод, <b>Сахих аль-Бухари</b> и <b>Хифз</b> с <b>Tarteel AI</b>, который слушает ваше чтение и следует за ним по Мусхафу.
+  Коран на <b>Windows</b> и <b>macOS</b>: Мединский Мусхаф постранично, более 80 чтецов (Quran Foundation, mp3quran.net) с подсветкой слов и аятов,
+  переводы, тафсир и пословный перевод, <b>Сахих аль-Бухари</b> и <b>Хифз</b> с <b>Tarteel AI</b> и <b>Tilawa AI</b>, которые слушают ваше чтение, следуют за ним по Мусхафу и показывают ошибки.
   Работает без интернета.
 </p>
 
@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для Windows</b></a> — <code>Sakina-Quran-Setup-1.1.6.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для Windows</b></a> — <code>Sakina-Quran-Setup-1.2.1.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для macOS</b></a> — <code>Sakina-Quran-1.1.6-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.1.6-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Скачать для macOS</b></a> — <code>Sakina-Quran-1.2.1-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.2.1-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.tg.md">Тоҷикӣ</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">Что нового</a>
 </p>
@@ -159,13 +159,13 @@
 
 ### Windows
 
-1. Скачайте `Sakina-Quran-Setup-1.1.6.exe` со страницы [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Запустите. Если Sakina Quran уже установлена, установщик покажет *Обновление → 1.1.6* с кнопкой **Обновить** — папка, настройки, закладки, прогресс Хифза и загрузки сохранятся.
+1. Скачайте `Sakina-Quran-Setup-1.2.1.exe` со страницы [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
+2. Запустите. Если Sakina Quran уже установлена, установщик покажет *Обновление → 1.2.1* с кнопкой **Обновить** — папка, настройки, закладки, прогресс Хифза и загрузки сохранятся.
 3. Установщик **не подписан**: если SmartScreen покажет «Windows защитила ваш компьютер», нажмите **Подробнее → Выполнить в любом случае**.
 
 ### macOS
 
-1. Скачайте DMG: `Sakina-Quran-1.1.6-arm64.dmg` для Apple Silicon (M1–M5) или `Sakina-Quran-1.1.6-x64.dmg` для Intel. Откройте и перетащите **Sakina Quran** в **Программы**.
+1. Скачайте DMG: `Sakina-Quran-1.2.1-arm64.dmg` для Apple Silicon (M1–M5) или `Sakina-Quran-1.2.1-x64.dmg` для Intel. Откройте и перетащите **Sakina Quran** в **Программы**.
 2. **Перед первым запуском** откройте **Терминал** (`⌘ Пробел` → *Терминал*) и выполните:
 
    ```bash
