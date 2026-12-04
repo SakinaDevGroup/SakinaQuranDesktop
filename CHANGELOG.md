@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4 — 2026-12-04
+
+- **Smaller Windows updates:** the in-app **Update** downloads only the changed parts of the installer (a differential download). The block map of every published installer is kept in a permanent `update-files` release, so this keeps working after old version releases are removed. If it isn't possible, the full installer is downloaded as before.
+
 ## 1.2.3 — 2026-12-04
 
 - **Nature scenes in the full-screen player:** with a background sound on, a matching high-quality video plays behind the player: rain on a window, the sea, a forest waterfall, wind in the grass, a misty forest. It loops without a cut, dissolves between scenes, and fades away when the sounds stop; with no sound on, the player is unchanged. The videos ship with the app (offline).
