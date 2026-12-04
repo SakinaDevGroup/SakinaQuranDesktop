@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.1 — 2026-12-04
+
+- **Tilawa AI** — a second recitation AI next to Tarteel AI (Settings → Mushaf). It runs fully on this computer, follows your recitation word by word and marks mistakes in orange and red. It keeps to the place you are reading: a slip of a few words that also occur in another surah no longer moves it there, and after a misread it finds you again within a word or two.
+- **Smooth continuous Mushaf:** when Tarteel AI or Tilawa AI finds you on another page, the all-pages view moves straight to your line and glides onto it with the pages already drawn — no dark flash.
+- **80+ reciters** — the imams of Makkah and Madinah first, then the classic masters and the world's best-known reciters, with photos; Badr al-Turki, Maher al-Muaiqly, Nasser al-Qatami, Siratullo Raupov and many more (audio from mp3quran.net and Assabile).
+- **Reciters page redesigned** — sections by rank, equal cards, search in Arabic, English and Russian.
+- **The player plays ayah by ayah:** its reciter list offers only reciters timed ayah by ayah for the whole Quran, so a chosen ayah or range plays exactly that and the Mushaf highlights the ayah being recited. Reciters who recorded whole surahs are played from the Reciters page, and the full player opens only for timed reciters.
+- Playing an ayah, a range or the Mushaf while a whole-surah reciter is chosen switches to the last timed reciter you chose, with a short note.
+- The Tilawa AI badge fits on one line.
+
 ## 1.1.6 — 2026-12-03
 
 - **Tarteel AI** waits on similar ayahs (the same, or one word apart) until one is clearly being read, and confirms the first place before moving the page — no more switching between surahs; the open page and moving on to a similar surah are checked the same way.
