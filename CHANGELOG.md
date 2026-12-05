@@ -1,11 +1,11 @@
 # Changelog
 
-## 1.2.6 — 2026-12-04
+## 1.2.6 — 2026-12-05
 
 - **Three views in the full-screen player:** **Full**, **Ayah** (the former Compact view: the ayah large with the player card) and **Nature** — only the scene and its sound, with the top bar stepping aside while the mouse rests. **Nature** appears in the switch only while a background sound is on; turning every sound off brings the previous view back. Switching is smooth, and the choice is remembered.
 - **Ayah carousel:** in the Ayah view the finished ayah slides up, loses its colour and fades while the next one rises from below and lights up. Going back (previous ayah) plays it in reverse. The short pause between two ayahs no longer flashes the surah's first ayah (also in the Full view's list).
 - **Word sync only:** the player card always shows the word-by-word follow-along (the Queue tab is gone from it).
-- **New background sounds with their own scenes:** **Campfire** (wood crackling, logs burning at night), **Night** (crickets under a starry sky) and **Thunder** (a distant storm, clouds lit from within). Real CC0 recordings and HD videos; a soft limiter keeps thunder claps and crackling clean.
+- **New background sounds with their own scenes:** **Campfire** (a soft, even wood-fire crackle; logs burning at night), **Forest** (crickets; a slow flight over a misty mountain pine forest) and **Thunder** (a distant storm, clouds lit from within). Real CC0 recordings and HD videos; a soft limiter keeps thunder claps and crackling clean.
 - **Background sounds card:** frosted glass, opens and closes smoothly, closes with a click anywhere else or Esc; every sound tile keeps one size (the volume appears inside the tile).
 - **Range repeat in one compact pill:** ayahs from–to, ×1 to ×10 or ×∞, and one Repeat / Stop button.
 - **Smoother details:** the sounds button and the view switch resize smoothly when their labels change.
