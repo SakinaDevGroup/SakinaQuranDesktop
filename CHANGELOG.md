@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.8 — 2026-12-05
+
+- **Pages turn on time with Tilawa AI:** when you finish the last word of a page in the Mushaf, the page turns right away, as soon as you pause or by the next ayah at the latest. It no longer waits until a few words of the next page have been read.
+- **A new surah starts on its first word:** going on from the end of a surah into the next one (Al-Fatiha → Al-Baqarah, say), the recitation is followed from the first word. Before, it took three or four words to catch up and marked the opening words as not read. The Basmala between surahs is no longer taken for Al-Fatiha's first ayah, and a short opening such as الٓمٓ is not marked as missed.
+- **Steadier following:** a pause, or an unclear sound between ayahs, no longer moves the place back to an ayah already read.
+
 ## 1.2.7 — 2026-12-05
 
 - **Pronunciation review with Tilawa AI:** while you recite in the Mushaf, every word said with a wrong letter or harakah is caught — a dropped hamza (نْعَمْتَ for أَنْعَمْتَ), ض said as د, a wrong vowel at the end of a word — not only wrong or missed words. Readings that are correct (stopping on a word, joining ayahs, hamzat al-wasl) are not marked.
