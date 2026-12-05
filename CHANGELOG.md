@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.7 — 2026-12-05
+
+- **Pronunciation review with Tilawa AI:** while you recite in the Mushaf, every word said with a wrong letter or harakah is caught — a dropped hamza (نْعَمْتَ for أَنْعَمْتَ), ض said as د, a wrong vowel at the end of a word — not only wrong or missed words. Readings that are correct (stopping on a word, joining ayahs, hamzat al-wasl) are not marked.
+- **Marked in the Mushaf:** the word turns red and a red underline draws in under it, along the reading direction. When you pause (or stop), a compact bar at the bottom lists the words to look at — the count, each word with its ayah, and your own voice saying it; reading on hides it.
+- **Comparison card** (tap a marked word or a chip): **You read** — your own recording and the word as it was heard, the differing letters in red; **Correct** — the word from the Mushaf text, the letters to say in green, and how it is pronounced. Tap either word to hear it: your voice, or the correct word said on its own. **My ayah** and **Ayah by the reciter** compare the whole ayah; the reciter can be chosen in the card. Arrows and ← / → move between the mistakes.
+- **Private by design:** your voice is kept in memory only while the app runs — never saved to disk or sent anywhere — and is cleared when you start reciting again.
+- Runs fully on this computer with the Tilawa AI model you already have (nothing new to download). Credits for the phonetic reference (quran-transcript by obadx, MIT) are in Settings → About.
+
 ## 1.2.6 — 2026-12-05
 
 - **Three views in the full-screen player:** **Full**, **Ayah** (the former Compact view: the ayah large with the player card) and **Nature** — only the scene and its sound, with the top bar stepping aside while the mouse rests. **Nature** appears in the switch only while a background sound is on; turning every sound off brings the previous view back. Switching is smooth, and the choice is remembered.
