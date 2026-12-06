@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.9 — 2026-12-06
+
+- **Hifz checks hear your pronunciation:** *Recite with Tilawa AI* in *Test yourself* now checks every word you recite from memory and how it is said. A word with a wrong letter or harakah gets a red wavy underline; under the passage, the words to look at are listed with your own voice, and tapping one opens the comparison card. Each pronunciation mistake takes a little off the passage's score.
+- **Your progress on the Hifz page:** under *Test yourself*, a new card compares each check with the previous one of the same juz or surah — better or lower, by how much, with a short word of encouragement — and today with your last day of checks. Every portion has its line of scores, its best, the number of checks and *Check again*. The result screen of a check shows the same comparison (and *New best!*).
+- **Tilawa AI, Tarteel AI and Tests on separate tabs:** each kind of check is followed on its own; a tab appears after your first check of that kind, and the tabs switch smoothly. The Tilawa AI tab also follows your pronunciation mistakes — fewer or more than last time.
+- **Mushaf theme in the Mushaf toolbar:** the sun / moon switch for light or dark pages now sits in the Mushaf toolbar in place of the info button, so it is at hand in full-screen reading too.
+- **Clearer review:** the mistakes bar is readable on every combination of light or dark pages and interface (also in full screen); the comparison card has no separate play buttons — tap the word to hear it — and its Arabic is centred.
+
 ## 1.2.8 — 2026-12-05
 
 - **Pages turn on time with Tilawa AI:** when you finish the last word of a page in the Mushaf, the page turns right away, as soon as you pause or by the next ayah at the latest. It no longer waits until a few words of the next page have been read.
