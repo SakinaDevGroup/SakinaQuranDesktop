@@ -106,6 +106,10 @@ KFGQPC V4 Madani pages drawn from vector fonts, an **illuminated surah header**,
 Reciters from Quran Foundation and mp3quran.net with ayah and word timings. *Recitation settings*: a range of ayahs (it may cross surahs), repeat each ayah and the whole set, a pause after every ayah — time to recite it yourself — and the speed. The **full-screen player** has three views: **Full**, **Ayah** (the current ayah large, sliding up as the next one rises) and **Nature** — only the scene and its sound: rain, river, ocean, wind, birds, campfire, forest and a distant storm, real recordings with HD video. Curated **Collections**, your own playlists, a sleep timer and one Download Center.
 
 <p align="center">
+  <img src="docs/screenshots/60-player-ayah.jpg" width="49%" alt="Full-screen player, Ayah view: the current ayah over a forest scene" />
+  <img src="docs/screenshots/61-player-full.jpg" width="49%" alt="Full-screen player, Full view: cover, controls and the ayah list in sync" />
+</p>
+<p align="center">
   <img src="docs/screenshots/33-recitation-settings.jpg" width="49%" alt="Recitation settings: range, repeats, pauses, speed" />
   <img src="docs/screenshots/40-collections.jpg" width="49%" alt="Collections with the collection of the day" />
 </p>
