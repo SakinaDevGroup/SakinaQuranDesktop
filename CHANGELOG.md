@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 — 2026-12-06
+
+- **Three ways to test yourself:** the *Test yourself* card on the Hifz page now has three buttons — **Questions**, **Recite with Tarteel AI** and **Recite with Tilawa AI**. A recitation button switches the app's recitation AI to it, so the check listens with exactly the AI you chose; the button of the current AI is highlighted.
+- **Three modes on the check page:** Questions, Tarteel AI and Tilawa AI side by side. The Tilawa AI card is marked *Advanced* and says what it adds: each word's pronunciation is checked, and its mistakes lower the score. Switching between the cards switches the AI smoothly.
+- **The AI is chosen with the check:** in Hifz the microphone no longer opens the AI card on right-click (in the Mushaf it still does), so a check never changes its AI halfway.
+
 ## 1.2.9 — 2026-12-06
 
 - **Hifz checks hear your pronunciation:** *Recite with Tilawa AI* in *Test yourself* now checks every word you recite from memory and how it is said. A word with a wrong letter or harakah gets a red wavy underline; under the passage, the words to look at are listed with your own voice, and tapping one opens the comparison card. Each pronunciation mistake takes a little off the passage's score.
