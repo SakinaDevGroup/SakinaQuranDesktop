@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1 — 2026-12-07
+
+- **Azkar and duas in your language:** morning and evening azkar, duas from the Qur'an and Sunnah, ruqyah, the names of Allah and the khatm dua are shown in Russian or English when the app is in that language, always with the Arabic text and its transliteration. The hand-made translations are published at [GitHub](https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration) and [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration); the app downloads them on first start — from GitHub, or from Hugging Face if GitHub cannot be reached — checks them and then reads them offline. Without the internet the Tajik text is shown with a note.
+- **Sahih al-Bukhari follows the app's language:** the language switch is gone — Tajik shows the Tajik *Mukhtasar*, Russian the Russian collection, English the Tajik text translated automatically.
+- **Tajik texts translated automatically:** surah introductions and, for English readers, the hadith are translated into the app's language. *Settings → General → Translate Tajik texts automatically* (on by default) turns it off; the *Show original* button is gone.
+
 ## 1.3.0 — 2026-12-06
 
 - **Three ways to test yourself:** the *Test yourself* card on the Hifz page now has three buttons — **Questions**, **Recite with Tarteel AI** and **Recite with Tilawa AI**. A recitation button switches the app's recitation AI to it, so the check listens with exactly the AI you chose; the button of the current AI is highlighted.

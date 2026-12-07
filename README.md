@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for Windows</b></a> — <code>Sakina-Quran-Setup-1.3.0.exe</code>
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for Windows</b></a> — <code>Sakina-Quran-Setup-1.3.1.exe</code>
   <br />
-  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for macOS</b></a> — <code>Sakina-Quran-1.3.0-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.3.0-x64.dmg</code> (Intel)
+  <a href="https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest"><b>⬇ Download for macOS</b></a> — <code>Sakina-Quran-1.3.1-arm64.dmg</code> (Apple Silicon) · <code>Sakina-Quran-1.3.1-x64.dmg</code> (Intel)
   <br /><br />
   <a href="README.tg.md">Тоҷикӣ</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new</a>
 </p>
@@ -39,14 +39,12 @@
   <img src="docs/screenshots/04-mushaf-dark.jpg" width="49%" alt="The Mushaf with dark pages" />
 </p>
 
-## What's new in 1.3.0
+## What's new in 1.3.1
 
-- **Three ways to test yourself.** The *Test yourself* card on the Hifz page has three buttons — **Questions**, **Recite with Tarteel AI** and **Recite with Tilawa AI** — and the check page shows the same three modes side by side. A recitation button switches the app's AI to it, so the check listens with exactly the AI you chose; in Hifz the microphone no longer changes the AI halfway.
-- **Hifz checks hear your pronunciation.** *Recite with Tilawa AI* now checks every word you say from memory *and how you say it*: a wrong letter or harakah gets a red wavy underline, and the words to look at are listed under the passage with your own voice. Each pronunciation mistake takes a little off the score.
-- **Your progress, on the Hifz page.** Under *Test yourself*, a new card compares each check with the previous one of the same juz or surah — better or lower, by how much — today against your last day of checks, and every portion with its line of scores, its best and a *Check again* button.
-- **Three separate tabs: Tilawa AI, Tarteel AI and Tests.** Each kind of check is followed on its own, and its tab appears after your first check of that kind. The Tilawa AI tab, the harder level, also follows your pronunciation mistakes: fewer or more than last time.
-- **The Mushaf theme switch** (sun / moon) now sits in the Mushaf toolbar, so the pages can go light or dark in full-screen reading too.
-- **A clearer review:** the mistakes bar is readable on every combination of light and dark pages and interface, and the comparison card is simpler — tap a word to hear it; the Arabic is centred.
+- **Azkar and duas in your language.** Morning and evening azkar, duas from the Qur'an and Sunnah, ruqyah, the names of Allah and the khatm dua are shown in **Russian** or **English** when the app is in that language — always with the Arabic text and its transliteration. The translations were made by hand from the Tajik and are published openly on [GitHub](https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration) and [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration); the app downloads them on first start (from either one) and then reads them offline.
+- **Sahih al-Bukhari follows the app's language.** No language switch any more: Tajik shows the Tajik *Mukhtasar*, Russian the Russian collection, English the Tajik text translated automatically.
+- **Tajik texts translated automatically.** Surah introductions and, for English readers, the hadith are translated into the app's language. **Settings → General → Translate Tajik texts automatically** (on by default) turns it off.
+- _From 1.3.0:_ three ways to test yourself in Hifz — **Questions**, **Recite with Tarteel AI** and **Recite with Tilawa AI** — with pronunciation checks, your progress card and separate tabs for each kind of check.
 
 Full history in the [changelog](CHANGELOG.md).
 
@@ -181,15 +179,15 @@ The **Tajweed** page teaches the sixteen rules one at a time: each with a word t
 
 ### Windows
 
-1. Download `Sakina-Quran-Setup-1.3.0.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
-2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update → 1.3.0* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
+1. Download `Sakina-Quran-Setup-1.3.1.exe` from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest).
+2. Run it and choose the folder. If Sakina Quran is already installed, the installer says *Update → 1.3.1* and its button is **Update**: the folder, settings, bookmarks, Hifz progress and downloaded recitations are kept.
 3. The installer is **not code-signed**: Windows SmartScreen may show *“Windows protected your PC”* — click **More info → Run anyway**.
 
 **Requirements:** Windows 10/11 x64, 4 GB RAM, about 500 MB of disk space (plus the AI models, if you download them).
 
 ### macOS
 
-1. Download the DMG from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest): `Sakina-Quran-1.3.0-arm64.dmg` for Apple Silicon (M1–M5), `Sakina-Quran-1.3.0-x64.dmg` for Intel. Open it and drag **Sakina Quran** into **Applications**.
+1. Download the DMG from [Releases](https://github.com/SakinaDevGroup/SakinaQuranDesktop/releases/latest): `Sakina-Quran-1.3.1-arm64.dmg` for Apple Silicon (M1–M5), `Sakina-Quran-1.3.1-x64.dmg` for Intel. Open it and drag **Sakina Quran** into **Applications**.
 2. **Before the first start**, open **Terminal** (`⌘ Space` → *Terminal* → `Return`) and run:
 
    ```bash
