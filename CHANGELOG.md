@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.3 — 2026-12-08
+
+- **Downloaded data updates itself:** every time the app starts (and twice a day while it runs) it checks each downloaded translation, tafsir, word-by-word set and Mushaf against the newest release on GitHub — or on the Hugging Face mirror when GitHub cannot be reached — and installs a newer copy at once (checked against its published SHA-256). If nothing is new, nothing is downloaded.
+- **Fixed: a download that kept starting over:** a set could be fetched by two downloads at once into the same file, so the progress bar reached the end and jumped back again and again. The app now keeps one download per file and repairs a queue left in that state.
+- **Fixed: Download did nothing after Delete:** deleting a set while it was still downloading left a stuck download behind. Deleting now also stops and clears its download.
+- **Translation & tafsir page:** update buttons next to every downloaded translation, the tafsir and the word-by-word set; the choices and the preview are two panels that scroll separately.
+
 ## 1.3.2 — 2026-12-08
 
 - **Word by word in Tajik:** tap an ayah to see the Tajik meaning under every Arabic word — for all 77,429 words of the Qur'an. The set is new, made for SAKINA from the Persian word-by-word translation, written in Tajik Cyrillic with the izofa («ба номи Худованд», «роҳи касоне, ки») and checked against the Arabic original. The names of Allah are written with a capital letter («Бахшанда», «Меҳрубон», «Ҳаким»), as are the names of prophets, places and angels. It is published openly at [GitHub](https://github.com/SakinaDevGroup/quran-word-by-word-tajik) and [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/quran-word-by-word-tajik); the app downloads it when Tajik is chosen (from GitHub, or from Hugging Face if GitHub cannot be reached) and then reads it offline.
