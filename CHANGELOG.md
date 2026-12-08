@@ -2,10 +2,11 @@
 
 ## 1.3.2 — 2026-12-08
 
-- **Word by word in Tajik:** tap an ayah to see the Tajik meaning under every Arabic word — for all 77,429 words of the Qur'an. The set is new, made for SAKINA from the Persian word-by-word translation, written in Tajik Cyrillic with the izofa («ба номи Худованд», «роҳи касоне, ки») and checked against the Arabic original. It is published openly at [GitHub](https://github.com/SakinaDevGroup/quran-word-by-word-tajik) and [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/quran-word-by-word-tajik); the app downloads it when Tajik is chosen (from GitHub, or from Hugging Face if GitHub cannot be reached) and then reads it offline.
+- **Word by word in Tajik:** tap an ayah to see the Tajik meaning under every Arabic word — for all 77,429 words of the Qur'an. The set is new, made for SAKINA from the Persian word-by-word translation, written in Tajik Cyrillic with the izofa («ба номи Худованд», «роҳи касоне, ки») and checked against the Arabic original. The names of Allah are written with a capital letter («Бахшанда», «Меҳрубон», «Ҳаким»), as are the names of prophets, places and angels. It is published openly at [GitHub](https://github.com/SakinaDevGroup/quran-word-by-word-tajik) and [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/quran-word-by-word-tajik); the app downloads it when Tajik is chosen (from GitHub, or from Hugging Face if GitHub cannot be reached) and then reads it offline.
 - **Word by word in English:** English meanings of every word come from Quran.com; they need the internet the first time and are kept for a week.
 - **For English readers:** the Saheeh International translation and an English transliteration of the Qur'an (Russian readers get a Russian transliteration), downloaded automatically for the app's language.
 - **Sahih al-Bukhari in English:** the full English translation by Dr. Muhammad Muhsin Khan (7,252 hadiths), downloaded on first use, instead of the automatic translation.
+- **Update button for downloaded data:** in Downloads, every downloaded translation, tafsir, word-by-word set and Mushaf has an update button: it looks on GitHub for a newer version and installs it at once (checked against the SHA-256 that GitHub publishes).
 - **Corrected data arrives by itself:** when a downloaded set is corrected on GitHub, the app fetches the new copy at start.
 - **Word cards:** the Arabic word no longer touches its meaning.
 
