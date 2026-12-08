@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.2 — 2026-12-08
+
+- **Word by word in Tajik:** tap an ayah to see the Tajik meaning under every Arabic word — for all 77,429 words of the Qur'an. The set is new, made for SAKINA from the Persian word-by-word translation, written in Tajik Cyrillic with the izofa («ба номи Худованд», «роҳи касоне, ки») and checked against the Arabic original. It is published openly at [GitHub](https://github.com/SakinaDevGroup/quran-word-by-word-tajik) and [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/quran-word-by-word-tajik); the app downloads it when Tajik is chosen (from GitHub, or from Hugging Face if GitHub cannot be reached) and then reads it offline.
+- **Word by word in English:** English meanings of every word come from Quran.com; they need the internet the first time and are kept for a week.
+- **For English readers:** the Saheeh International translation and an English transliteration of the Qur'an (Russian readers get a Russian transliteration), downloaded automatically for the app's language.
+- **Sahih al-Bukhari in English:** the full English translation by Dr. Muhammad Muhsin Khan (7,252 hadiths), downloaded on first use, instead of the automatic translation.
+- **Corrected data arrives by itself:** when a downloaded set is corrected on GitHub, the app fetches the new copy at start.
+- **Word cards:** the Arabic word no longer touches its meaning.
+
 ## 1.3.1 — 2026-12-07
 
 - **Azkar and duas in your language:** morning and evening azkar, duas from the Qur'an and Sunnah, ruqyah, the names of Allah and the khatm dua are shown in Russian or English when the app is in that language, always with the Arabic text and its transliteration. The hand-made translations are published at [GitHub](https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration) and [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration); the app downloads them on first start — from GitHub, or from Hugging Face if GitHub cannot be reached — checks them and then reads them offline. Without the internet the Tajik text is shown with a note.
