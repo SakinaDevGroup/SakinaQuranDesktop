@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.4 — 2026-12-09
+
+- **KFGQPC Uthmanic Hafs shows every sign correctly:** with this Quran font some signs were drawn as a dotted circle ◌ — over the silent alif in «ءَامَنُوا۟» (almost 4,000 places) — and the sukun looked like that sign. While this font is selected, four Quranic signs are now shown with the code points the King Fahd Complex font expects (checked word by word against the official KFGQPC Hafs text). The Quran text itself is unchanged: search, Hifz and copying use the original text.
+- **No circles in azkar and duas:** the Arabic comma «،», «؟» and «؛», which this font lacks, are taken from Amiri Quran.
+- **Persian text in Amiri:** the «فارسی» label and the Persian word-by-word meanings no longer show circles.
+
 ## 1.3.3 — 2026-12-08
 
 - **Downloaded data updates itself:** every time the app starts (and twice a day while it runs) it checks each downloaded translation, tafsir, word-by-word set and Mushaf against the newest release on GitHub — or on the Hugging Face mirror when GitHub cannot be reached — and installs a newer copy at once (checked against its published SHA-256). If nothing is new, nothing is downloaded.
