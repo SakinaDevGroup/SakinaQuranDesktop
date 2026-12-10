@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.6 — 2026-12-10
+
+- **IndoPak Mushaf offline:** the 15-line IndoPak Mushaf (610 pages) ships with the app, set in DigitalKhatt IndoPak (text, page layout and font). It opens at once, with no download and no internet.
+- **Persian in its own typeface (Parastoo):** the Persian translation everywhere it appears (surah page, ayah panel, Translation & tafsir, player, Tajweed page, saved ayah images), the Persian word-by-word meanings and Persian titles («فارسی», «ترجمه فارسی»), right to left. The Quran text and other Arabic keep their own fonts.
+- **Translation & tafsir page:** a Persian translation and a left-to-right one are shown one under the other instead of side by side.
+
 ## 1.3.4 — 2026-12-09
 
 - **KFGQPC Uthmanic Hafs shows every sign correctly:** with this Quran font some signs were drawn as a dotted circle ◌ — over the silent alif in «ءَامَنُوا۟» (almost 4,000 places) — and the sukun looked like that sign. While this font is selected, four Quranic signs are now shown with the code points the King Fahd Complex font expects (checked word by word against the official KFGQPC Hafs text). The Quran text itself is unchanged: search, Hifz and copying use the original text.
